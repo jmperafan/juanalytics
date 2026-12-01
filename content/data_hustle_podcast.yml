@@ -1,4 +1,95 @@
 data_hustle_podcast:
+- url: https://www.youtube.com/watch?v=1Lp_oAQU0GI
+  title: "A Wiki for Your Agents, Shifting Roles and the Personal Data Warehouse - #23 Dumky de Wilde"
+  date: 2026-11-30
+  podcast: The Data Hustle Podcast
+  episode: "23"
+  description: |-
+    Give your agent the same context you would give a new colleague, and it gets much better at your data.
+
+    In this episode of The Data Hustle, we speak with Dumky de Wilde, Developer & Agent Experience Engineer at MotherDuck and co-author of Fundamentals of Analytics Engineering, about building data tools for developers and the agents they use.
+
+    Dumky explains what agent experience engineering looks like in practice: markdown documentation for agents, a cookbook of prompts and templates that your agent fills in together with you, and a remote MCP server that lets an agent query your data warehouse directly. He describes semantic context as the step after the semantic layer, a wiki for agents. A few descriptions on tables and columns plus some context about your organization cut the number of turns an agent needs in half, or by as much as 75 percent in his estimate. The knowledge worth writing down is what you would tell a new intern: which tables are legacy, which sales table to use for the EU, and whether amounts are in cents.
+
+    We also discuss what separates intermediate from advanced AI users, from running several agents in parallel across Git worktrees to building your own agent. Dumky explains why the boundaries of every data role are shifting, and why knowing what a tool like D3 can do and developing taste matter more now that the plumbing is cheap. He shares side projects: MotherDuck's dive gallery, a Doom-style dashboard you walk through, and a learning game he built for his kids. He also explains why managing skills is a mess today, and how progressive disclosure helps agents deal with multiple product versions.
+
+    Finally, Juan and Dumky look back at Fundamentals of Analytics Engineering, the book they co-wrote, and what has aged well. The conversation then turns to personalised learning, the personal data warehouse, and why access to good models shapes how much people trust AI.
+
+    Find Dumky:
+    LinkedIn: https://www.linkedin.com/in/dumkydewilde/
+    Website: https://www.dumky.net
+    GitHub: https://github.com/dumkydewilde
+
+    Straight Data Talk podcast (co-hosted by Dumky):
+    Website: https://straightdatatalk.com
+
+    Mentioned in the episode:
+    MotherDuck: https://motherduck.com
+    Create a MotherDuck account with your agent: https://new.motherduck.com
+    MotherDuck MCP server: https://motherduck.com/docs/sql-reference/mcp/
+    MotherDuck dive gallery: https://motherduck.com/dive-gallery/
+    DuckDB: https://duckdb.org
+    Model Context Protocol (MCP): https://modelcontextprotocol.io
+    FastMCP: https://gofastmcp.com
+    Conductor: https://conductor.build
+    D3: https://d3js.org
+    Edward Tufte: https://www.edwardtufte.com
+    DABstep benchmark (Adyen): https://huggingface.co/spaces/adyen/DABstep
+    Fundamentals of Analytics Engineering (Packt): https://www.packtpub.com/en-us/product/fundamentals-of-analytics-engineering-9781837632114
+
+    More from Dumky:
+    Orchestrating coding agents: https://www.dumky.net/shorts/orchestrating-coding-agents/
+    5G, full bars, nothing loads: Or how I learned to start learning with LLMs: https://www.dumky.net/posts/5g-full-bars-nothing-loads-learning-with-llms/
+    A Brief History of Data Visualization: https://www.dumky.net/projects/motherduck-dataviz-tutorial/
+  thumbnail: https://i.ytimg.com/vi/1Lp_oAQU0GI/maxresdefault.jpg
+  tags: []
+- url: https://www.youtube.com/watch?v=ugyrZBvH3T4
+  title: "Give Me a Reason to Care, Iceberg Has Won and Getting Hired Without Applying - #22 Sam LaFell"
+  date: 2026-11-27
+  podcast: The Data Hustle Podcast
+  episode: "22"
+  description: |-
+    Write your own emails, show up at meetups, and give your time before you ask for anyone else's.
+
+    In this episode of The Data Hustle, we speak with Sam LaFell, Data Platform Architect at Snowflake, co-host of the Saturdata podcast and author of the Dancing with Data newsletter.
+
+    Sam looks back on 18 months as a digital nomad, explains why most US employers now say no to the same request, and shows how tax, legal and data residency rules turn working abroad into a risk. He then sets out what a data architect should learn in 2026: ANSI SQL, networking and security, the concepts the Lindy effect says will last. On open table formats, Sam says Iceberg has won the debate, calls an open catalog your emergency plan, and walks through how Polaris and the Open Semantic Interchange moved from Snowflake into Apache.
+
+    On AI, Sam uses internal tools and MCP servers for research, writes his own emails to clients and colleagues, and sometimes leaves a typo in on purpose so people know a human wrote it.
+
+    For graduates, he covers job postings that collect a thousand applications in a day because bots apply at scale, the recruiters who found him on LinkedIn, and what to agree before an unpaid internship: hands-on work, a reference, and help finding the next role.
+
+    Finally, Sam tells how a year of meetup conversations turned into his Snowflake referral, why he turns down referral requests from strangers, and the advice behind the episode title: give people a reason to care, and give your own time before you ask for theirs.
+
+    Find Sam:
+    LinkedIn: https://www.linkedin.com/in/samlafell/
+    Website: https://www.samlafell.com
+    Dancing with Data newsletter: https://blog.samlafell.com
+    Dancing with Data on YouTube: https://www.youtube.com/channel/UCudnfcJ3GbpW1301yEaEQnA
+    GitHub: https://github.com/samlafell
+    X: https://x.com/samlafell
+
+    Saturdata podcast (co-hosted by Sam):
+    Website: https://saturdata.github.io/home/
+    YouTube: https://www.youtube.com/@SaturdataPod
+    Spotify: https://open.spotify.com/show/5QolhKm1jDZzVuHO0S9ZBo
+    Apple Podcasts: https://podcasts.apple.com/us/podcast/saturdata/id1878774351
+    Show resources: https://github.com/saturdata/resources
+
+    Mentioned in the episode:
+    Snowflake: https://www.snowflake.com
+    Apache Iceberg: https://iceberg.apache.org/
+    Apache Polaris: https://polaris.apache.org/
+    Unity Catalog (open source): https://unitycatalog.io/
+    Open Semantic Interchange, now Apache Ossie (incubating): https://ossie.apache.org/
+    Raleigh Snowflake User Group: https://usergroups.snowflake.com/raleigh/
+
+    More from Sam:
+    Digital Nomad Chronicles: A Gentle Intro: https://blog.samlafell.com/p/nomad_pt1
+    Let's use MCP: No fluff approach for Developers and Engineers: https://blog.samlafell.com/p/lets-use-mcp-no-fluff-approach-for
+    Introducing the Full Stack Data Workshop: https://blog.samlafell.com/p/introducing-the-full-stack-data-workshop
+  thumbnail: https://i.ytimg.com/vi/ugyrZBvH3T4/maxresdefault.jpg
+  tags: []
 - url: https://www.youtube.com/watch?v=ASsAi5TsSO0
   title: "Make Yourself Replaceable, Selling Simple Solutions and Freelance Rates - #21 Jody Hesch"
   date: 2026-11-20
