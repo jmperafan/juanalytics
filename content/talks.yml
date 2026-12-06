@@ -19,7 +19,7 @@ talks:
   description: Sharing insights and strategies for effectively onboarding junior analytics
     engineers.
   date: 2025-10-14
-  thumbnail: https://placehold.co/600x400/1e293b/94a3b8?text=Coalesce+2025
+  thumbnail: https://custom.cvent.com/AAA082CF8AF040B3BF7010DC31CEFBE9/pix/8b2c2bb6ba2a449cb201d4597b04981a.png
   tags: [dbt, Analytics Engineering, Career Development]
   event: Coalesce 2025
   location: Las Vegas, NV
@@ -27,7 +27,7 @@ talks:
   title: 'dbt turbocharge: Query optimization in dbt'
   date: '2024-09-04'
   description: A networking gathering for data professionals featuring presentations on Analytics Engineering, data stacks, data ops, modeling, testing, and team structures.
-  thumbnail: https://placehold.co/600x400/1e293b/94a3b8?text=Medellin+dbt+Meetup
+  thumbnail: https://secure.meetupstatic.com/photos/event/a/a/e/7/600_513283751.jpeg
   tags: [dbt, Performance Tuning, SQL]
   event: Medellín dbt Meetup
   location: Medellín, Colombia
@@ -147,7 +147,7 @@ talks:
   date: '2024-09-25'
   description: In this talk, we will explore the various testing capabilities that dbt offers
     to ensure data quality and reliability..
-  thumbnail: https://placehold.co/600x400/1e293b/94a3b8?text=Budapest+dbt+Meetup
+  thumbnail: https://secure.meetupstatic.com/photos/event/6/9/2/3/600_523046915.jpeg
   tags: [dbt, Programming]
   event: Budapest dbt Meetup
   location: Budapest, Hungary
@@ -163,7 +163,7 @@ talks:
 - title: 'Roadmap to Data Maturity: How to Become a Data-Driven Organization'
   date: '2022-09-14'
   description: A talk about the roadmap to Data Maturity and strategies for becoming a data-driven organization.
-  thumbnail: /public/images/thumbnails/big_data_expo_2022.jpg
+  thumbnail: /images/thumbnails/big_data_expo_2022.jpg
   tags:
   - Data Strategy
   - Data Maturity
@@ -203,7 +203,7 @@ talks:
   title: 'Self-service BI: your preparation before the whole organization jumps in'
   date: '2019-03-28'
   description: In this talk, we will discuss self-service from a project planning perspective.
-  thumbnail: https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F58335348%2F149188760893%2F1%2Foriginal.20190312-161519?w=1000&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C104%2C680%2C340&amp;s=bc270ece27d544cf51579bcf19e23bb1
+  thumbnail: https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F58335348%2F149188760893%2F1%2Foriginal.20190312-161519?w=1000&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C104%2C680%2C340&s=bc270ece27d544cf51579bcf19e23bb1
   tags: [Data Visualization, Data Strategy]
   event: Insights in Data Visualization
   location: Antwerp, Belgium
@@ -211,7 +211,7 @@ talks:
   title: 'Psychoacoustics: perception cannot be measured in decibels'
   date: '2017-11-24'
   description: An exploration of psychoacoustics and how human perception of sound extends beyond simple decibel measurements. A look at the fascinating intersection between physics, biology, and how we experience sound.
-  thumbnail: /public/images/thumbnails/nerd_nite_2017.jpeg
+  thumbnail: /images/thumbnails/nerd_nite_2017.jpeg
   tags: [Psychology]
   event: Nerdnite #34
   location: Amsterdam, The Netherlands
