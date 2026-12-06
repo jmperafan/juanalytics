@@ -5,38 +5,42 @@ pubDate: 2026-12-05
 heroImage: '/blog/ai-guardrails-for-dbt-cover.webp'
 tags: [dbt, Artificial Intelligence, Data Governance]
 ---
-On December 10 I'm presenting "AI Guardrails for dbt" at the [NYC dbt Meetup](https://www.meetup.com/nyc-dbt-meetup/events/317303493). If you can't make it, here's the short version, with links to the real docs for each tool and the slides to download at the bottom.
+On December 10, I'm talking about AI guardrails for dbt projects at the [NYC dbt Meetup](https://www.meetup.com/nyc-dbt-meetup/events/317303493). If you can't make it, here's the short version, with links to the docs for each tool and the slides to download at the bottom.
+
+## Slides
+
+[Download the full deck (PDF)](/blog/ai-guardrails-for-dbt-slides.pdf)
 
 ## The Job Changed
 
-Writing code used to be the bottleneck. More output meant hiring more people or learning faster. A one-person team can now ship what used to take twenty, and run into the same scale problems: models nobody has read, tests that pass for the wrong reasons, metrics that drift between dashboards.
+Writing code used to be the bottleneck. More output meant hiring more people or becoming better at writing code. Right now, a one-person team can now deploy the same amount of code that a large team a few years back. Consequently, even small teams are now running into scale issues that only large data teams had to worry about.
 
 ![A single highlighted person icon among a grid of greyed-out ones.](/blog/ai-guardrails-for-dbt-one-person-team.webp)
 
-Agents write the code now. Judgment is what's left, and it matters more than it used to.
+Agents write the code now. The complexity of data worked has shifted to the validation step.
 
 ## Big Idea 1: Make It Deterministic
 
-A prompt like "check that every model has tests" is probabilistic. Likely, never guaranteed. A script that does the same check is deterministic: same input, same result, every time.
+A prompt like "rename every column to snake case" is probabilistic. Not a guarantee. It is similar to asking your teammates to do it. They might still forget, specially if you have a long list of requirements. AI is exactly the same, only difference is that your teammates actually care about being fired.
+
+The solution is asking AI to write a script that does it. After that, you don't need AI anymore. It is not always possible or practical, but every tasks that can be done deterministically should not be delegated to an agent.
 
 ![Side by side: dice icons labeled probabilistic (prompts, context, skills) next to a terminal icon labeled deterministic (scripts, hooks, pre-commit, CI/CD).](/blog/ai-guardrails-for-dbt-deterministic.webp)
-
-Don't ask the AI to do the task. Ask it to write the script that does it, then run the script every time.
 
 ## Big Idea 2: Validation Is the New Bottleneck
 
 There's a spectrum here, in order of how much you can trust it:
 
-1. A human reviews every line
-2. The agent checks its own work
-3. A script validates the output
-4. A hook blocks actions that produce bad code before they even run
+1. Ask a human to review the output
+2. Ask the agent to check its own work
+3. Write a script validates the output
+4. Enable strict defaults that actively block bad code
 
-Most teams are stuck at 1 or 2. The guardrails worth building live at 3 and 4.
+Most teams are stuck at 1 or 2, assign human reviewers and adding validation steps to the prompt. Neither of these methods is fool proof. It is a better idea to have a comprehensive test suite that blocks PRs if any of them are not passing. Or, even better, using hooks to block agents from doing bad practices. For example, it is generally wise to block AI from doing a full `dbt build` without any `--select`.
 
 ## The Toolkit
 
-dbt already gave data teams guardrails most codebases don't have: version control, tests, CI/CD, a semantic layer. AI needs the same kind of scaffolding.
+dbt already comes with plenty of guardrails. If you are using dbt for your data workflows, you might already be familiar with version control, tests, CI/CD, semantic layers, modularity, configuration as code. Similar to how SQL needs these dbt features to be more robust and mantainable, AI also needs some practices and open protocols to make its output more secure, reliable, and cost efficient.
 
 ![Two parallel columns: dbt's guardrails (version control, modularity, tests, documentation, lineage, CI/CD, semantic layer, macros) plus AI's equivalents (AGENTS.md, prompts, context, skills, MCP, hooks, sub-agents, evals).](/blog/ai-guardrails-for-dbt-dbt-plus-ai.webp)
 
@@ -54,7 +58,7 @@ An open convention for briefing a coding agent on a project, the same way a READ
 
 A skill is a folder: a `SKILL.md` with instructions, plus any scripts it needs, that an agent loads only when a task matches its one-line description. The description stays in context cheaply at all times. The full instructions, and any scripts that run as real code instead of model guesswork, only load once a task calls for them. That's what lets a project carry dozens of skills without every one of them competing for space in the context window.
 
-[Claude Code's Agent Skills docs →](https://code.claude.com/docs/en/skills)
+[Claude Code&#39;s Agent Skills docs →](https://code.claude.com/docs/en/skills)
 
 ### The dbt MCP Server
 
@@ -90,14 +94,4 @@ An open-source tool that reads your project's `manifest.json` right after `dbt p
 
 A sub-agent is a second agent definition (its own markdown file, usually scoped to a narrower set of tools) that starts with fresh context and one job, like reviewing a diff. It has no memory of how the code got written, so it isn't anchored to the first agent's reasoning about its own output.
 
-[Claude Code's sub-agents docs →](https://code.claude.com/docs/en/sub-agents)
-
----
-
-None of this requires a big-bang rewrite. Write an AGENTS.md. Connect the MCP server. Ask the AI to write one deterministic script instead of doing the task by hand. Add pre-commit. The rest follows.
-
-## Slides
-
-[Download the full deck (PDF)](/blog/ai-guardrails-for-dbt-slides.pdf)
-
-If you're in New York on the 10th, come say hi.
+[Claude Code&#39;s sub-agents docs →](https://code.claude.com/docs/en/sub-agents)
