@@ -1,4 +1,65 @@
 data_hustle_podcast:
+- url: https://www.youtube.com/watch?v=6zXXsfTuoik
+  title: "Don't Vibe Code Your Connectors, the Worst APIs and Data Teams of One - #25 Ethan Aaron"
+  date: 2026-12-07
+  podcast: The Data Hustle Podcast
+  episode: "25"
+  description: |-
+    Moving data from A to B looks like a solved problem until you meet the APIs behind it.
+
+    In this episode of The Data Hustle, we speak with Ethan Aaron, founder and CEO of Portable, a fixed-price data integration company in New York, about the long tail of data connectors, selling to enterprises, and where data careers are heading.
+
+    Ethan tells us how an entrepreneurial father, a dislike of authority and a stint standing up the data team at LiveRamp led him to start Portable, and why he spent years as the company's main integration developer. He shares the worst APIs he has met: documentation that only existed as a Flash app, a vendor that sent a ten thousand dollar bill for one yoga studio's worth of data, GraphQL that always returns 200, and a live "I'm a teapot" error. We also discuss why Portable moved from enterprise sales to self-service and is now going back, why enterprise buyers need documentation and PDFs instead of a free trial, and why Portable never introduced passwords at all.
+
+    We then dig into why ingestion is never really a commodity, with every endpoint and field multiplying the work, and what happens when people vibe code their own connectors. Ethan explains why you must confirm an AI model is using the official API documentation, the risk of routing API keys through unknown MCP servers, and why rate limits, retries and error codes rarely mean what they say. On go-to-market, he explains why he would rather run a no-pitch monthly happy hour in New York and small virtual roundtables with heads of data than send another cold email.
+
+    Finally, Ethan walks through how data teams grew from one person to ten and shrank back to one, how AI is helping those teams dig out, and why the data people who will be valued in the next two to five years are the ones who use data to grow revenue, not just to streamline their own stack.
+
+    Find Ethan:
+
+    LinkedIn: https://www.linkedin.com/in/ethanaaron/
+    Portable: https://portable.io/
+  thumbnail: https://i.ytimg.com/vi/6zXXsfTuoik/maxresdefault.jpg
+  tags: []
+- url: https://www.youtube.com/watch?v=Oq4FV8GHxMY
+  title: "Robots Working for Robots, Context at Machine Speed and Column-Level Lineage - #24 Sarah Levy"
+  date: 2026-12-03
+  podcast: The Data Hustle Podcast
+  episode: "24"
+  description: |-
+    Enterprise AI keeps succeeding in the POC and failing at scale, because the people curating its context cannot keep up with machines.
+
+    In this episode of The Data Hustle, we speak with Sarah Levy, co-founder and CEO of Euno, an AI context platform, about what AI agents actually need to know before they can act on enterprise data.
+
+    Sarah explains how Euno thinks about standing out in a crowded market, why AI has brought new budgets and new decision makers to the data space, and why the company went all in on large enterprises in early 2025. She argues that most deployed agents today run simple workflows on siloed copies of data with hand-held glossaries, and that teams hiring dozens of people to build semantic layers for their agents are really hiring people to work for the robots. Her point: context built by people at people speed cannot keep up with machines that change things at machine speed, which is why accuracy decays as soon as data models change.
+
+    We then get into how Euno works: automatically mapping metadata and operational signals across every platform into a live graph, enriching it with domains, certifications and agent personas, and using that knowledge to turn data practices like semantic layer builds and migrations into agentic ones. Sarah makes the case for column-level lineage that runs from Salesforce through Snowflake to a calculated field in Tableau, and why "dbt has lineage too" misses the question of what you need lineage for. We also cover security when anyone can spin up agents, scoping the context each agent can see, and how Euno reverse engineers the places BI tools hide business logic.
+
+    Finally, Sarah shares her definition of good context, from semantics to transformation logic to data health, why a wrong number can compound into costly actions when an agent acts on it, and how Euno benchmarks context accuracy using the canonical questions an organization actually asks.
+
+    Find Sarah:
+    LinkedIn: https://www.linkedin.com/in/sarahlevyschreier
+    Euno: https://euno.ai
+    Book a demo: https://euno.ai/book-a-demo
+    Sarah on the Euno blog: https://euno.ai/resources/author/sarah-levy
+    Euno on YouTube: https://www.youtube.com/@euno_ai
+
+    Mentioned in the episode:
+    How Anthropic enables self-service data analytics with Claude: https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude
+    Euno column-level lineage: https://euno.ai/product/column-level-lineage
+    Euno context calibration (benchmarks): https://euno.ai/product/context-calibration
+    dbt: https://www.getdbt.com
+    Snowflake: https://www.snowflake.com
+    Tableau: https://www.tableau.com
+    Power BI: https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi
+    Looker: https://cloud.google.com/looker
+
+    More from Sarah:
+    Context is a series of leaps of faith: https://euno.ai/blog/context-is-a-series-of-leaps-of-faith
+    Euno productizes Anthropic's framework: https://euno.ai/blog/euno-productizes-anthropics-framework-for-trusted-enterprise-ai
+    Enterprise AI keeps dying between the demo and the rollout (The AI Journal): https://aijourn.com/enterprise-ai-keeps-dying-between-the-demo-and-the-rollout-the-model-was-never-the-problem/
+  thumbnail: https://i.ytimg.com/vi/Oq4FV8GHxMY/maxresdefault.jpg
+  tags: []
 - url: https://www.youtube.com/watch?v=1Lp_oAQU0GI
   title: "A Wiki for Your Agents, Shifting Roles and the Personal Data Warehouse - #23 Dumky de Wilde"
   date: 2026-11-30
